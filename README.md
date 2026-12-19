@@ -1,2 +1,21 @@
-# zhino-script-ziyong
-明月秋青脚本 A5.5.0 原版主脚本自托管镜像
+# 明月秋青脚本 A5.5.0（个人自托管备份）
+
+> 本仓库不是原作者发布页。脚本由原作者 **sillytavner-jpg** 创作和维护，所有署名与权利归原作者所有。这里只保存一份原样副本，供个人自用，并非本人原创。
+
+## 来源
+
+- 原作者仓库：[sillytavner-jpg/zhino-script](https://github.com/sillytavner-jpg/zhino-script)
+- 上游版本：`v5.5.0`（秋青 A5.5.0）
+- 上游原文件：`dist/index.js`
+- 上游原始导入地址：`https://cdn.jsdelivr.net/gh/sillytavner-jpg/zhino-script@v5.5.0/dist/index.js`
+
+## 本仓库内容
+
+- `index.js` 是上游 `dist/index.js` 的原样副本，未修改。
+- 文件大小：2,017,677 字节。
+- SHA-256：`af77f9893161b0d1d2ca03d531f29a759cfbb1edadf0236b54fd61c1f5f910e3`
+- 本仓库只用于备份主脚本，不发布 Release。
+
+## 说明
+
+原作者停更后，为防上游仓库未来无法访问而保留此备份。脚本运行时仍会加载其原本使用的公共 CDN 依赖。原作者如恢复更新，请以原作者仓库为准。
